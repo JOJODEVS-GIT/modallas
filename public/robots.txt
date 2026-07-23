@@ -1,0 +1,19 @@
+# Robots.txt for Modallas's Event & Design
+# https://modallas-event-design.netlify.app
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://modallas-event-design.netlify.app/sitemap.xml
+
+# Disallow admin or private areas (if any)
+Disallow: /admin/
+Disallow: /private/
+
+# Allow all search engines to crawl images
+User-agent: Googlebot-Image
+Allow: /images/
+
+User-agent: Bingbot
+Allow: /
